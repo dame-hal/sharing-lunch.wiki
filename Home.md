@@ -15,3 +15,7 @@ Welcome to the sharing-lunch wiki!
 * お店の名前: 必須
 * URL: 任意
 * 評価（５段階）: 必須
+
+### Validation timing
+- 入力フォーム入力時にリアルタイムバリデーションを実行
+- submitボタンが押された際にバリデーションを実行
